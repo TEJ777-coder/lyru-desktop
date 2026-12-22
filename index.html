@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Live Lyrics</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- This is the login screen that shows first -->
+  <div id="login-container">
+    <button id="login-btn">Connect to Spotify</button>
+  </div>
+
+  <!-- This is the player screen that shows after login -->
+  <div id="player-container" style="display: none;">
+    <h3 id="track-name">Waiting for music...</h3>
+    <p id="artist-name">Artist</p>
+    
+    <!-- ADDED: This is where your lyrics will load! -->
+    <p id="lyrics" style="white-space: pre-wrap; font-size: 16px; margin-top: 15px;">Waiting for lyrics...</p>
+  </div>
+
+  <!-- This links our frontend logic -->
+  <script src="renderer.js"></script>
+</body>
+</html>

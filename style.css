@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+  /* This creates a semi-transparent dark background */
+  background: rgba(0, 0, 0, 0.6); 
+  overflow: hidden; 
+  /* This makes the frameless window draggable with your mouse */
+  -webkit-app-region: drag; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+}
+
+#login-container {
+  /* We have to disable drag on the button so you can actually click it */
+  -webkit-app-region: no-drag; 
+}
+
+button {
+  padding: 10px 24px;
+  font-size: 16px;
+  background-color: #1DB954; /* Spotify Green */
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #1ed760;
+  transform: scale(1.05);
+}
+
+#player-container {
+  width: 100%;
+}
+
+h3 {
+  margin: 0 0 5px 0;
+  font-size: 24px;
+  /* A slight drop shadow to make the text pop over any background */
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.8);
+}
+
+p {
+  margin: 0;
+  font-size: 16px;
+  color: #b3b3b3;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.8);
+}
